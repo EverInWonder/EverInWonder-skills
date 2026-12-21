@@ -2,9 +2,7 @@
 
 # ✨ EverInWonder Skills
 
-**Little skills that learn and read alongside you.**
-
-*Small skills for curious minds.*
+**Little skills for curious minds.**
 
 ![Agent Skills](https://img.shields.io/badge/Agent-Skills-444444)
 ![SKILL.md](https://img.shields.io/badge/format-SKILL.md-6E56CF)
@@ -14,9 +12,7 @@
 
 ---
 
-This is where I keep the skills I write for AI assistants. Each one is a folder: drop it in, and your assistant picks up a new knack.
-
-They follow the open [Agent Skills](https://agentskills.io) format, so they work in Claude, Codex, Gemini CLI, Cursor, GitHub Copilot, and any other assistant that reads SKILL.md.
+These skills follow the open [Agent Skills](https://agentskills.io) format. Each one is a folder: drop it into Claude, Codex, Gemini CLI, Cursor, GitHub Copilot, or any other assistant that reads SKILL.md, and it picks up a new knack.
 
 ## 📚 Skills
 
@@ -32,7 +28,7 @@ They follow the open [Agent Skills](https://agentskills.io) format, so they work
 
 ## 📄 License
 
-All [MIT](LICENSE). Use them, remix them, and if one helps you read something you love, I'd love to hear about it.
+All [MIT](LICENSE). Use them, remix them, and if one helps you explore something you love, I'd love to hear about it.
 
 <div align="center">
 
