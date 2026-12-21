@@ -79,6 +79,8 @@
 
 <div align="center">
 
+*If it helps you read something you love, I'd love to hear about it.*
+
 Made with 📖 and a lot of heart-to-hearts.
 
 </div>

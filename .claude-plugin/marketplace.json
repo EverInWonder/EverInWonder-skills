@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "book-buddy",
-      "description": "陪你读英文原著：越过词义，听见心意。A reading companion for English books that explains why the writer chose this word.",
+      "description": "A reading companion for English novels that explains why the writer chose this word. For Chinese-speaking readers.",
       "source": "./",
       "strict": false,
       "skills": [
