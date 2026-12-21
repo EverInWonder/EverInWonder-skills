@@ -2,7 +2,7 @@
 
 # ✨ EverInWonder Skills
 
-**一些陪你学、陪你读的小技能。**
+**Little skills that learn and read alongside you.**
 
 *Small skills for curious minds.*
 
@@ -14,25 +14,25 @@
 
 ---
 
-这里放着我写给 AI 助手的 skill。每一个都是一个文件夹，装进去，你的助手就多了一种本事。
+This is where I keep the skills I write for AI assistants. Each one is a folder: drop it in, and your assistant picks up a new knack.
 
-它们用的是 [Agent Skills](https://agentskills.io) 开放格式，Claude、Codex、Gemini CLI、Cursor、GitHub Copilot 等支持 SKILL.md 的助手都能用。
+They follow the open [Agent Skills](https://agentskills.io) format, so they work in Claude, Codex, Gemini CLI, Cursor, GitHub Copilot, and any other assistant that reads SKILL.md.
 
-## 📚 技能
+## 📚 Skills
 
-| | Skill | 它能陪你做什么 |
+| | Skill | What it does with you |
 |---|---|---|
-| 📖 | [**Book Buddy · 阅己**](skills/book-buddy/) | 陪你读英文原著：不只告诉你词是什么意思，更陪你读出作者为什么偏偏选了它 |
+| 📖 | [**Book Buddy · 阅己**](skills/book-buddy/) | Reads English novels with you, and goes past what a word means to *why the writer chose it*. Written for Chinese-speaking readers. |
 
-## 🚀 安装
+## 🚀 Install
 
-- **Claude Code**：`/plugin marketplace add EverInWonder/everinwonder-skills`，再挑你想要的 skill 安装
-- **Claude 应用**：把 skill 的文件夹打成 zip，在 Skills 设置里上传
-- **Codex、Gemini CLI、Cursor、GitHub Copilot** 等：把 skill 文件夹放进它们各自的 skills 目录
+- **Claude Code**: `/plugin marketplace add EverInWonder/everinwonder-skills`, then install the skill you want
+- **Claude app**: zip a skill's folder and upload it in Settings → Skills
+- **Codex, Gemini CLI, Cursor, GitHub Copilot** and others: copy the skill's folder into that tool's skills directory
 
-## 📄 许可
+## 📄 License
 
-全部 [MIT](LICENSE)。欢迎拿去用、拿去改，也欢迎告诉我你用它读了什么书。
+All [MIT](LICENSE). Use them, remix them, and if one helps you read something you love, I'd love to hear about it.
 
 <div align="center">
 
