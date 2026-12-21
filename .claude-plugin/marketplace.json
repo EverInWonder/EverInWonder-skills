@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "book-buddy",
-      "description": "A reading companion for English novels that explains why the writer chose this word. For Chinese-speaking readers.",
+      "description": "Reading companion for Chinese-speaking readers of English books (e.g. Harry Potter).",
       "source": "./",
       "strict": false,
       "skills": [

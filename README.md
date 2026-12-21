@@ -18,6 +18,7 @@ These skills follow the open [Agent Skills](https://agentskills.io) format. Each
 
 | | Skill | What it does with you |
 |---|---|---|
+| [book-buddy](skills/book-buddy) | Reading companion for Chinese-speaking readers of English books (e.g. Harry Potter). |
 | 📖 | [**Book Buddy · 阅己**](skills/book-buddy/) | Reads English novels with you, and goes past what a word means to *why the writer chose it*. Written for Chinese-speaking readers. |
 
 ## 🚀 Install
