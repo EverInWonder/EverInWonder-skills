@@ -1,0 +1,17 @@
+{
+  "name": "everinwonder-skills",
+  "owner": {
+    "name": "EverInWonder"
+  },
+  "plugins": [
+    {
+      "name": "book-buddy",
+      "description": "陪你读英文原著：越过词义，听见心意。A reading companion for English books that explains why the writer chose this word.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/book-buddy"
+      ]
+    }
+  ]
+}
